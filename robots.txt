@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://NOME.vercel.app/sitemap.xml
